@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+
+<title>
+For Pritu ❤️
+</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(
+135deg,
+#050505,
+#120014,
+#250019
+);
+
+overflow:hidden;
+
+height:100vh;
+
+color:white;
+}
+
+.intro{
+
+position:fixed;
+
+inset:0;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+background:
+radial-gradient(
+circle,
+#250019,
+#050505
+);
+
+z-index:99999;
+
+transition:1.2s;
+}
+
+.intro.hide{
+
+opacity:0;
+
+pointer-events:none;
+}
+
+.intro h1{
+
+font-family:
+'Dancing Script',
+cursive;
+
+font-size:58px;
+
+color:#ff75c8;
+
+text-shadow:
+0 0 25px #ff75c8;
+
+animation:
+pulse 2s infinite;
+}
+
+.intro p{
+
+margin-top:10px;
+
+opacity:.8;
+}
+
+.startBtn{
+
+margin-top:25px;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:40px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:600;
+
+color:white;
+
+background:
+linear-gradient(
+45deg,
+#ff4fa0,
+#ff85d2
+);
+
+box-shadow:
+0 0 25px rgba(
+255,
+79,
+160,
+.4
+);
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.06);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.background{
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+z-index:-1;
+}
+
+.petal{
+
+position:absolute;
+
+top:-50px;
+
+animation:
+fall linear infinite;
+
+opacity:.8;
+}
+
+@keyframes fall{
+
+0%{
+
+transform:
+translateY(-50px)
+rotate(0deg);
+
+}
+
+100%{
+
+transform:
+translateY(120vh)
+rotate(360deg);
+
+}
+
+}
+
+.progress{
+
+position:fixed;
+
+top:18px;
+
+left:50%;
+
+transform:
+translateX(-50%);
+
+display:flex;
+
+gap:10px;
+
+z-index:999;
+}
+
+.dot{
+
+width:12px;
+
+height:12px;
+
+border-radius:50%;
+
+background:
+rgba(
+255,
+255,
+255,
+.2
+);
+
+transition:.4s;
+}
+
+.dot.active{
+
+background:#ff70bf;
+
+box-shadow:
+0 0 15px
+#ff70bf;
+}
+
+.slider{
+
+display:flex;
+
+width:300vw;
+
+height:100vh;
+
+transition:
+transform .65s ease;
+}
+
+.slide{
+
+width:100vw;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+}
+.card{
+
+width:min(
+92vw,
+430px
+);
+
+background:
+rgba(
+255,
+255,
+255,
+.08
+);
+
+backdrop-filter:
+blur(10px);
+
+border:
+1px solid
+rgba(
+255,
+255,
+255,
+.12
+);
+
+border-radius:30px;
+
+padding:16px;
+
+box-shadow:
+0 0 35px
+rgba(
+255,
+0,
+170,
+.18
+);
+
+animation:
+cardShow 1s ease;
+}
+
+@keyframes cardShow{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(40px)
+scale(.92);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0)
+scale(1);
+
+}
+
+}
+
+.card img{
+
+width:100%;
+
+height:520px;
+
+object-fit:cover;
+
+border-radius:22px;
+
+display:block;
+
+animation:
+slowZoom
+8s ease-in-out
+infinite alternate;
+}
+
+@keyframes slowZoom{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.05);
+}
+
+}
+
+.swipeText{
+
+position:fixed;
+
+bottom:22px;
+
+left:50%;
+
+transform:
+translateX(-50%);
+
+font-size:14px;
+
+opacity:.75;
+
+letter-spacing:1px;
+}
+
+.letterBtn{
+
+width:100%;
+
+margin-top:18px;
+
+padding:15px;
+
+border:none;
+
+cursor:pointer;
+
+border-radius:16px;
+
+font-size:18px;
+
+font-weight:600;
+
+color:white;
+
+background:
+linear-gradient(
+45deg,
+#ff4fa0,
+#ff8ad6
+);
+
+box-shadow:
+0 0 25px
+rgba(
+255,
+79,
+160,
+.4
+);
+
+transition:.3s;
+}
+
+.letterBtn:hover{
+
+transform:
+scale(1.03);
+}
+
+.musicBtn{
+
+position:fixed;
+
+right:15px;
+
+top:15px;
+
+width:50px;
+
+height:50px;
+
+border:none;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:20px;
+
+background:
+rgba(
+255,
+255,
+255,
+.12
+);
+
+color:white;
+
+backdrop-filter:
+blur(10px);
+
+z-index:9999;
+}
+
+.letterPage{
+
+position:fixed;
+
+inset:0;
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+background:
+linear-gradient(
+135deg,
+#fffaf6,
+#ffeef8
+);
+
+z-index:99999;
+}
+.paper{
+
+width:min(
+92vw,
+750px
+);
+
+background:white;
+
+border-radius:28px;
+
+padding:35px;
+
+box-shadow:
+0 20px 60px
+rgba(
+0,
+0,
+0,
+.18
+);
+
+transform:
+scale(.85);
+
+animation:
+paperOpen .7s ease forwards;
+}
+
+@keyframes paperOpen{
+
+to{
+
+transform:
+scale(1);
+
+}
+
+}
+
+.paper h1{
+
+text-align:center;
+
+font-size:52px;
+
+margin-bottom:25px;
+
+font-family:
+'Dancing Script',
+cursive;
+
+color:#ff4fa0;
+}
+
+#letterText{
+
+font-size:22px;
+
+line-height:1.9;
+
+color:#333;
+
+min-height:220px;
+}
+
+.cursor{
+
+display:inline-block;
+
+width:2px;
+
+height:24px;
+
+background:#ff4fa0;
+
+margin-left:3px;
+
+animation:
+blink .8s infinite;
+}
+
+@keyframes blink{
+
+50%{
+opacity:0;
+}
+
+}
+
+.closeBtn{
+
+margin-top:25px;
+
+padding:12px 25px;
+
+border:none;
+
+cursor:pointer;
+
+border-radius:12px;
+
+font-size:16px;
+
+background:#ff4fa0;
+
+color:white;
+}
+
+.heartBurst{
+
+position:absolute;
+
+pointer-events:none;
+
+font-size:24px;
+
+animation:
+burst 2s linear forwards;
+}
+
+@keyframes burst{
+
+0%{
+
+opacity:1;
+
+transform:
+translateY(0)
+scale(.5);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:
+translateY(-180px)
+scale(1.8);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div
+class="intro"
+id="intro">
+
+<h1>
+For Pritu ❤️
+</h1>
+
+<p>
+A Small Surprise...
+</p>
+
+<button
+class="startBtn"
+id="startBtn">
+
+Open ✨
+
+</button>
+
+</div>
+
+<div
+class="background"
+id="background">
+
+</div>
+
+<button
+class="musicBtn"
+id="musicBtn">
+
+🎵
+
+</button>
+
+<div class="progress">
+
+<div class="dot active"></div>
+
+<div class="dot"></div>
+
+<div class="dot"></div>
+
+</div>
+
+<div
+class="slider"
+id="slider">
+
+<div class="slide">
+
+<div class="card">
+
+<img
+src="image1.png"
+alt="">
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<div class="card">
+
+<img
+src="image2.png"
+alt="">
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<div class="card">
+
+<img
+src="image3.png"
+alt="">
+
+<button
+class="letterBtn"
+id="openLetter">
+
+📄 Apologise Message
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div
+class="swipeText">
+
+← Swipe →
+
+</div>
+
+<div
+class="letterPage"
+id="letterPage">
+
+<div class="paper">
+
+<h1>
+💌 I'm Sorry
+</h1>
+
+<div
+id="letterText">
+
+</div>
+
+<button
+class="closeBtn"
+id="closeLetter">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+const intro =
+document.getElementById(
+"intro"
+);
+
+document
+.getElementById(
+"startBtn"
+)
+.onclick=()=>{
+
+intro.classList.add(
+"hide"
+);
+
+};
+const slider =
+document.getElementById(
+"slider"
+);
+
+const dots =
+document.querySelectorAll(
+".dot"
+);
+
+let current = 0;
+
+let startX = 0;
+
+function updateSlider(){
+
+slider.style.transform =
+`translateX(-${current*100}vw)`;
+
+dots.forEach(dot=>
+dot.classList.remove(
+"active"
+)
+);
+
+dots[current]
+.classList.add(
+"active"
+);
+
+}
+
+document.addEventListener(
+"touchstart",
+e=>{
+
+startX =
+e.touches[0]
+.clientX;
+
+}
+);
+
+document.addEventListener(
+"touchend",
+e=>{
+
+const endX =
+e.changedTouches[0]
+.clientX;
+
+if(
+startX-endX>50 &&
+current<2
+){
+
+current++;
+
+updateSlider();
+
+}
+
+if(
+endX-startX>50 &&
+current>0
+){
+
+current--;
+
+updateSlider();
+
+}
+
+}
+);
+
+let mouseDown=false;
+
+document.addEventListener(
+"mousedown",
+e=>{
+
+mouseDown=true;
+
+startX=e.clientX;
+
+}
+);
+
+document.addEventListener(
+"mouseup",
+e=>{
+
+if(!mouseDown)
+return;
+
+mouseDown=false;
+
+const endX=
+e.clientX;
+
+if(
+startX-endX>50 &&
+current<2
+){
+
+current++;
+
+updateSlider();
+
+}
+
+if(
+endX-startX>50 &&
+current>0
+){
+
+current--;
+
+updateSlider();
+
+}
+
+}
+);
+
+const letterPage =
+document.getElementById(
+"letterPage"
+);
+
+document
+.getElementById(
+"openLetter"
+)
+.onclick=()=>{
+
+letterPage.style.display=
+"flex";
+
+heartBurst();
+
+startTyping();
+
+};
+document
+.getElementById(
+"closeLetter"
+)
+.onclick=()=>{
+
+letterPage.style.display=
+"none";
+
+};
+
+let alreadyTyped =
+false;
+
+function startTyping(){
+
+if(alreadyTyped)
+return;
+
+alreadyTyped=true;
+
+const target =
+document.getElementById(
+"letterText"
+);
+
+const text =
+
+`Pritu Cutie Pie Maaf Kr Do 🥺❤️
+
+Aage Se Kabhi Apko Hurt Nhi Krunga.
+
+Please Na Sweetie Pie 🌹💕
+
+Main Bas Itna Chahta Hu Ki
+Aap Hamesha Smile Karo.
+
+Agar Maine Kabhi Apko
+Sad Kiya Ho To Dil Se Sorry.
+
+You Are Very Special ❤️`;
+
+let i = 0;
+
+target.innerHTML =
+"";
+
+function type(){
+
+if(i < text.length){
+
+if(
+text[i] === "\n"
+){
+
+target.innerHTML +=
+"<br>";
+
+}else{
+
+target.innerHTML +=
+text[i];
+
+}
+
+i++;
+
+setTimeout(
+type,
+38
+);
+
+}else{
+
+target.innerHTML +=
+'<span class="cursor"></span>';
+
+}
+
+}
+
+type();
+
+}
+
+function heartBurst(){
+
+for(
+let i=0;
+i<25;
+i++
+){
+
+const heart =
+document.createElement(
+"div"
+);
+
+heart.className =
+"heartBurst";
+
+heart.innerHTML =
+[
+"❤️",
+"💕",
+"💖",
+"💘",
+"🌹"
+][
+Math.floor(
+Math.random()*5
+)
+];
+
+heart.style.left =
+Math.random()*100
++ "vw";
+
+heart.style.top =
+(
+40+
+Math.random()*40
+)
++ "vh";
+
+document.body
+.appendChild(
+heart
+);
+
+setTimeout(
+()=>{
+
+heart.remove();
+
+},
+2000
+);
+
+}
+
+}
+const background =
+document.getElementById(
+"background"
+);
+
+for(
+let i=0;
+i<20;
+i++
+){
+
+const petal =
+document.createElement(
+"div"
+);
+
+petal.className =
+"petal";
+
+petal.innerHTML =
+[
+"🌹",
+"🌸",
+"💕"
+][
+Math.floor(
+Math.random()*3
+)
+];
+
+petal.style.left =
+Math.random()*100
++ "%";
+
+petal.style.fontSize =
+(
+16+
+Math.random()*18
+)
++ "px";
+
+petal.style.animationDuration =
+(
+8+
+Math.random()*10
+)
++ "s";
+
+petal.style.animationDelay =
+Math.random()*5
++ "s";
+
+background.appendChild(
+petal
+);
+
+}
+
+const musicBtn =
+document.getElementById(
+"musicBtn"
+);
+
+let musicOn=false;
+
+musicBtn.onclick=()=>{
+
+musicOn=!musicOn;
+
+if(musicOn){
+
+musicBtn.innerHTML =
+"🔊";
+
+}else{
+
+musicBtn.innerHTML =
+"🎵";
+
+}
+
+};
+
+document.addEventListener(
+"keydown",
+e=>{
+
+if(
+e.key==="ArrowRight"
+&& current<2
+){
+
+current++;
+
+updateSlider();
+
+}
+
+if(
+e.key==="ArrowLeft"
+&& current>0
+){
+
+current--;
+
+updateSlider();
+
+}
+
+}
+);
+function createSparkles(){
+
+for(
+let i=0;
+i<15;
+i++
+){
+
+const sparkle =
+document.createElement(
+"div"
+);
+
+sparkle.innerHTML =
+"✨";
+
+sparkle.style.position =
+"fixed";
+
+sparkle.style.left =
+Math.random()*100
++ "vw";
+
+sparkle.style.top =
+Math.random()*100
++ "vh";
+
+sparkle.style.pointerEvents =
+"none";
+
+sparkle.style.fontSize =
+(
+12+
+Math.random()*18
+)
++ "px";
+
+sparkle.style.opacity =
+".8";
+
+sparkle.style.zIndex =
+"5";
+
+sparkle.animate(
+
+[
+{
+transform:
+"translateY(0px)",
+opacity:0
+},
+
+{
+transform:
+"translateY(-40px)",
+opacity:1
+},
+
+{
+transform:
+"translateY(-80px)",
+opacity:0
+}
+
+],
+
+{
+duration:
+2000+
+Math.random()*2000
+}
+
+);
+
+document.body
+.appendChild(
+sparkle
+);
+
+setTimeout(
+()=>{
+
+sparkle.remove();
+
+},
+4000
+);
+
+}
+
+}
+
+setInterval(
+createSparkles,
+3500
+);
+
+window.addEventListener(
+"load",
+()=>{
+
+updateSlider();
+
+createSparkles();
+
+}
+);
+function pageFlash(){
+
+const flash =
+document.createElement(
+"div"
+);
+
+flash.style.position =
+"fixed";
+
+flash.style.inset = "0";
+
+flash.style.background =
+"rgba(255,255,255,.15)";
+
+flash.style.zIndex =
+"999999";
+
+flash.style.pointerEvents =
+"none";
+
+document.body.appendChild(
+flash
+);
+
+flash.animate(
+
+[
+{opacity:0},
+{opacity:1},
+{opacity:0}
+],
+
+{
+duration:800
+}
+
+);
+
+setTimeout(
+()=>{
+flash.remove();
+},
+800
+);
+
+}
+
+document
+.getElementById(
+"openLetter"
+)
+.addEventListener(
+"click",
+pageFlash
+);
+
+console.log(
+"Premium Apology Website Loaded ❤️"
+);
+
+</script>
+
+</body>
+
+</html>
